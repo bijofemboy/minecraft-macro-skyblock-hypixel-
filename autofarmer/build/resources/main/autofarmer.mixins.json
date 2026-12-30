@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "autofarmer.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ActionBarMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
