@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "autofarmer",
+  "version": "1.5.4",
+  "name": "AutoFarmer",
+  "description": "Waypoint patrol, mob hunting with pathfinding, mob attacker and auto fishing with an in-game menu (/autofarmer).",
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": { "client": ["autofarmer.AutoFarmer"] },
+  "mixins": ["autofarmer.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
